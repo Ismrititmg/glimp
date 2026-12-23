@@ -51,7 +51,7 @@ elif num==8:
   answer='Outlook not so good.'
 else:
  answer='Very doubtful.'
-print("Question:" + question)
+
 print("Magic 8 Ball: " + answer)
 
 
